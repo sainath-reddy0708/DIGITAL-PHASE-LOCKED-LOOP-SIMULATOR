@@ -54,6 +54,7 @@ Digital-PLL-Simulator/
 │
 ├── README.md
 └── Makefile
+|__ LICENSE
 
 ## Working Principle
 
