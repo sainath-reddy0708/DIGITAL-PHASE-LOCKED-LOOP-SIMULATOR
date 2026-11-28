@@ -1,6 +1,6 @@
 # Digital PLL Simulator
 
-## Discription
+## Description
 
 Digital PLL Simulator is a C-based project that
 demonstrates phase and frequency tracking using a
